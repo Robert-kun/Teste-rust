@@ -1,0 +1,21 @@
+PROJETO DE TESTE: RUST + KOTLIN PARA ANDROID
+
+O que este projeto faz:
+- O aplicativo Android mostra um botão.
+- Ao tocar no botão, Kotlin chama uma função nativa escrita em Rust.
+- Rust soma 2 + 3 e devolve 5 para o aplicativo.
+
+COMO USAR PELO CELULAR:
+1. Baixe e EXTRAIA este ZIP no seu celular.
+2. No GitHub, crie um repositório público chamado meu-app-rust.
+3. Dentro do repositório, escolha Add file > Upload files.
+4. Selecione TODOS os arquivos e pastas que estão dentro da pasta meu-app-rust extraída.
+   Importante: envie o conteúdo da pasta, não uma pasta ZIP dentro do repositório.
+5. Faça Commit changes na branch main.
+6. Abra a aba Actions e entre na compilação.
+7. Quando terminar com sucesso, abra a execução e baixe o artefato meu-app-android.
+8. Extraia o ZIP do artefato e instale app-debug.apk.
+
+OBSERVAÇÃO:
+A compilação é configurada para ARM64 (arm64-v8a), adequada ao Galaxy S23.
+Não é necessário instalar Rust, Android Studio ou Gradle no celular.
